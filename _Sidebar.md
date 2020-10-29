@@ -1,0 +1,29 @@
+## [⛺ Base Camp](https://github.com/boostcamp-2020/IssueTracker-35/wiki)
+### 📁 Documents
+- [📈 Product backlog](https://docs.google.com/spreadsheets/d/1Fy0vR5IKp6Ee8u2rHkwPh_xKnrRUMdr6LFsrstKQZSo/edit#gid=0)
+- [📃 API](https://github.com/boostcamp-2020/IssueTracker-35/wiki/API-%EB%AA%85%EC%84%B8)
+- [🎬 Demo scenario](https://github.com/boostcamp-2020/IssueTracker-35/wiki/Demo)
+
+---
+### ⚖ Rules
+- [🏄‍♀️ 생활 수칙](https://github.com/boostcamp-2020/IssueTracker-35/wiki/%EC%83%9D%ED%99%9C-%EC%88%98%EC%B9%99)
+- [🖥 개발 수칙](https://github.com/boostcamp-2020/IssueTracker-35/wiki/%EA%B0%9C%EB%B0%9C-%EC%88%98%EC%B9%99)
+
+---
+### 🖊 Records 
+<details>
+    <summary> ☕️ 일일 회고 & 데일리 스크럼 </summary>
+    
+- [1주차](https://github.com/boostcamp-2020/IssueTracker-35/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+</details>
+<details>
+    <summary> 🗓 주간 회고 </summary>
+    
+- [1주차]()
+
+</details>
+
+---
+
+### 🤯 Tech 
+- TBA
