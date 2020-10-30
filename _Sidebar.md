@@ -19,6 +19,8 @@
 <details>
     <summary> 🗓 주간 회고 </summary>
 
+- [1주차](https://github.com/boostcamp-2020/IssueTracker-35/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0
+)
 </details>
 <details>
     <summary> 👨‍👦‍👦 피어 세션 </summary>
