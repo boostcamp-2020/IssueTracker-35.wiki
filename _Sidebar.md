@@ -18,6 +18,11 @@
 </details>
 <details>
     <summary> 🗓 주간 회고 </summary>
+<details>
+    <summary> 피어 세션 </summary>
+- [1주차]()
+</details>
+
     
 - [1주차]()
 
