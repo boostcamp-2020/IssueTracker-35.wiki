@@ -8,7 +8,8 @@
     - 결과: 사용자가 DB에 없으면 DB에 저장 후 로그인
 
 ## 2주차
-
+- 목적: (1주차와 같음)
+### 회원가입 및 로그인
 - Case 2: 정상적인 username/password로 회원가입을 시도
     - 값: username은 boostcamp, password는 membership으로
     - 조건: boostcamp라는 사용자가 기존에 존재하지 않아야 함
@@ -24,8 +25,6 @@
     - 값: username은 boost, password는 campmembership로
     - 행동: sign up 버튼을 누름
     - 결과: username과 password는 6자리 이상 12자리 이하로 입력해야 한다는 메세지 출력 (회원가입 실패)
-
-
 
 ### 이슈 작성
 - Case 1: 새로운 이슈 작성
