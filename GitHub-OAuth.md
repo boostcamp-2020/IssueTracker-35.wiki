@@ -2,19 +2,21 @@
 이 매커니즘은 여러 기업들에 의해 사용되는데, 이를테면 아마존, 구글, 페이스북, 마이크로소프트, 트위터가 있으며 사용자들이 타사 애플리케이션이나 웹사이트의 계정에 관한 정보를 공유할 수 있게 허용한다.
 출처 : [Wikipedia](https://ko.wikipedia.org/wiki/OAuth)
 
+먼저, github에서 App 설정을 해줘야 한다.
+
 - Github App의 우측 상단 내 Profile 사진을 클릭하고 Settings > Developers settings > OAuth Apps > Settings 메뉴를 클릭
-- `New OAuth App` 버튼을 클릭하여 새로운 OAuth App을 만듭니다.
+- `New OAuth App` 버튼을 클릭하여 새로운 OAuth App을 만든다.
     - 최초 등록하는 경우, 버튼에는 `Register a new application`이라고 표시된다.
 
 ![Screen Shot 2020-10-27 at 23 00 21 PM](https://user-images.githubusercontent.com/49153756/97699025-d69ab800-1aec-11eb-9dda-11031203c2a0.png)
 
-- OAuth App 생성 화면에서 Application name, Homepage URL, Application description, Authorization callback URL을 입력한 후 `Register application`을 눌러 OAuth App을 생성을 완료합니다.
+- OAuth App 생성 화면에서 Application name, Homepage URL, Application description, Authorization callback URL을 입력한 후 `Register application`을 눌러 OAuth App을 생성을 완료한다.
 - Homepage URL 에는 구동시킬 페이지의 주소를 적으면 된다.
 - callback URL 은 나의 깃허브 계정을 이 앱에서 사용하겠다는 인증 등록에 대한 허가의 증거로 반환 값을 줄 URL을 설정한다. - 나는 SPA로 구현할 것이기 때문에 프론트 서버 주소를 입력했다.
 
 ---
 
-이후, 서버측에서  `.env` 에 `Client ID` 와 `Client Secret` 을 넣어두고 사용했다.
+서버측에서  `.env` 에 `Client ID` 와 `Client Secret` 을 넣어두고 사용했다.
 
 인증 흐름은 다음과 같다.
 
