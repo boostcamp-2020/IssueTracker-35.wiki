@@ -15,8 +15,9 @@
     <summary> ☕️ 일일 회고 & 데일리 스크럼 </summary>
     
 - [1주차](https://github.com/boostcamp-2020/IssueTracker-35/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-</details>
 - [2주차](https://github.com/boostcamp-2020/IssueTracker-35/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+</details>
 
 <details>
     <summary> 🗓 주간 회고 </summary>
