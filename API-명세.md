@@ -1,7 +1,8 @@
-# API 명세서
+# Documentation
+- [~~그런 거 없다~~](https://readytogosurvival.com/sd)
 
-### User
-
+# URL list
+## User
 - GET `/users`
     - 추가할 수 있는 assignee 목록 조회
 - POST `/users`
@@ -18,8 +19,7 @@
     - 토큰 발급
     - code
 
-### Issue
-
+## Issue
 - GET `/issues`
     - 전체 issue 목록 조회
     - (label, milestone 개수 포함)
@@ -51,8 +51,7 @@
     - issue에 관련된 milestone 목록 수정
     - milestone 배열
 
-### Comment
-
+## Comment
 - PATCH `/comments/:commentId`
     - comment 내용 수정
     - content
@@ -61,8 +60,7 @@
     - id
 - DELETE `/comments/:commentId/reactions/:reactionId`
 
-### Label
-
+## Label
 - POST `/labels`
     - label 생성
 - PUT `/labels/:labelId`
@@ -71,8 +69,7 @@
 - DELETE `/labels/:labelId`
     - label 삭제
 
-### Milestone
-
+## Milestone
 - POST `/milestones`
     - milestone 생성
 - PUT `/milestones/:milestoneId`
@@ -81,8 +78,7 @@
 - DELETE `/milestones/:milestoneId`
     - milestone 삭제
 
-### Image
-
+## Image
 - POST `/images`
     - 이미지 업로드
     - url, title
