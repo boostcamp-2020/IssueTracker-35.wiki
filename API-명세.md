@@ -7,12 +7,12 @@
     - 추가할 수 있는 assignee 목록 조회
 - POST `/users`
     - 회원가입
-    - username, password
+    - nickname, password
 - GET `/users/me`
     - 현재 유저정보
 - POST  `/users/login`
     - 일반 로그인
-    - username, password
+    - nickname, password
 - GET `/users/login/github`
     - github login url 조회
 - POST `/users/login/github`
