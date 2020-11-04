@@ -34,3 +34,4 @@
 
 ### 🤯 Tech 
 - [GitHub OAuth](https://github.com/boostcamp-2020/IssueTracker-35/wiki/GitHub-OAuth)
+- [무중단 CI/CD](https://github.com/boostcamp-2020/IssueTracker-35/wiki/%EB%AC%B4%EC%A4%91%EB%8B%A8-CI--&-CD-(Jenkins-&-Nginx-&-Docker))
