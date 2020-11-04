@@ -61,6 +61,8 @@
 - DELETE `/comments/:commentId/reactions/:reactionId`
 
 ## Label
+- GET `/labels`
+    - label 목록 조회
 - POST `/labels`
     - label 생성
 - PUT `/labels/:labelId`
@@ -70,6 +72,8 @@
     - label 삭제
 
 ## Milestone
+- GET `/milestones`
+    - milestone 목록 조회
 - POST `/milestones`
     - milestone 생성
 - PUT `/milestones/:milestoneId`
