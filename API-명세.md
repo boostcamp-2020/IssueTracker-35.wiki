@@ -35,7 +35,7 @@
     - id로 단일 issue 조회
     - (해당 issue의 comment 목록 포함)
     - (해당 issue의 assignee, label, milestone 목록 포함)
-- PATCH `/issues/:issueId` (body로 구분)
+- PATCH `/issues/:issueId`
     - issue title 수정  → title
     - issue open or close 상태 수정 → is_open
 - POST `/issues/:issueId/comments`
