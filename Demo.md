@@ -9,19 +9,19 @@
 
 ## 2주차
 - 목적: (1주차와 같음)
-### 회원가입 및 로그인
-- Case 2: 정상적인 username/password로 회원가입을 시도
+### ~~회원가입 및 로그인~~
+- ~~Case 2: 정상적인 username/password로 회원가입을 시도~~
     - 값: username은 boostcamp, password는 membership으로
     - 조건: boostcamp라는 사용자가 기존에 존재하지 않아야 함
     - 행동: sign up 버튼을 누름
     - 결과: 회원가입이 완료되어 해당 계정으로 로그인이 가능
 
-- Case 3: 이미 존재하는 username으로 회원가입을 시도
+- ~~Case 3: 이미 존재하는 username으로 회원가입을 시도~~
     - 값, 행동: Case 2와 같음
     - 조건: Case 2가 완료됨
     - 결과: 해당 username의 사용자가 존재한다는 메시지 출력 (회원가입 실패)
 
-- Case 4: 비정상적인 username/password로 회원가입을 시도
+- ~~Case 4: 비정상적인 username/password로 회원가입을 시도~~
     - 값: username은 boost, password는 campmembership로
     - 행동: sign up 버튼을 누름
     - 결과: username과 password는 6자리 이상 12자리 이하로 입력해야 한다는 메세지 출력 (회원가입 실패)
