@@ -16,6 +16,7 @@
     
 - [1주차](https://github.com/boostcamp-2020/IssueTracker-35/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2주차](https://github.com/boostcamp-2020/IssueTracker-35/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [3주차](https://github.com/boostcamp-2020/IssueTracker-35/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 </details>
 
