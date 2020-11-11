@@ -5,7 +5,7 @@
 ## User
 - GET `/users`
     - 추가할 수 있는 assignee 목록 조회
-- POST `/users`
+- ~~POST `/users`~~
     - 회원가입
     - nickname, password
 - GET `/users/me`
@@ -72,18 +72,18 @@
     - label 삭제
 
 ## Milestone
-- GET `/milestones`
+- ~~GET `/milestones`~~
     - milestone 목록 조회
-- POST `/milestones`
+- ~~POST `/milestones`~~
     - milestone 생성
-- PUT `/milestones/:milestoneId`
+- ~~PUT `/milestones/:milestoneId`~~
     - milestone 수정
     - title, due_date, content
-- DELETE `/milestones/:milestoneId`
+- ~~DELETE `/milestones/:milestoneId`~~
     - milestone 삭제
 
 ## Image
-- POST `/images`
+- ~~POST `/images`~~
     - 이미지 업로드
     - url, title
-- GET `/images/:uuid`
+- ~~GET `/images/:uuid`~~
