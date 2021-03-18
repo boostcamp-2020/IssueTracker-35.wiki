@@ -94,7 +94,7 @@ response example
 {
     "code": 200,
     "success": true,
-    "url": "https://github.com/login/oauth/authorize?client_id=395deddcf68b3d2466ea"
+    "url": "https://github.com/login/oauth/authorize?client_id=example"
 }
 ```
 
