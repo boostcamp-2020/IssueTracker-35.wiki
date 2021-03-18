@@ -104,7 +104,7 @@ request example
 
 ```
 {
-    "code": "de87f34c72b455fbd06b"
+    "code": "abc123456"
 }
 ```
 
